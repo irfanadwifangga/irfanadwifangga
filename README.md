@@ -8,7 +8,7 @@
 
 <br/>
 
-<a href="https://irfana.web.id"><img src="https://img.shields.io/badge/Portfolio-irfana.web.id-5b8def?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+<a href="https://irfana.tech"><img src="https://img.shields.io/badge/Portfolio-irfana.web.id-5b8def?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/irfanadwifangga"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:irvanadwifangga@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-ea4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
