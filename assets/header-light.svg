@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Irfana Dwi Fangga, fullstack developer, backend-first">
+  <rect width="1200" height="340" fill="#f4f1ea"/>
+  <g fill="#161513" font-family="Georgia, 'Times New Roman', serif">
+    <text x="56" y="168" font-size="104" letter-spacing="-3">Irfana Dwi</text>
+    <text x="56" y="268" font-size="104" letter-spacing="-3" font-style="italic">Fangga.</text>
+    <g font-size="25" text-anchor="end">
+      <text x="1144" y="204">Software that handles money,</text>
+      <text x="1144" y="236">data, and the dull work</text>
+      <text x="1144" y="268" font-style="italic">nobody wants to repeat.</text>
+    </g>
+  </g>
+  <g fill="#161513" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" letter-spacing="4">
+    <text x="56" y="49">FULLSTACK DEVELOPER, BACKEND-FIRST</text>
+    <text x="1144" y="49" text-anchor="end">JAKARTA BARAT, ID</text>
+  </g>
+  <path d="M56 68H1144M56 304H1144" stroke="#161513" stroke-width="1.5"/>
+</svg>
