@@ -6,7 +6,7 @@
 <p align="center">
   <a href="https://irfana.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-portfolio-dark.svg"><img src="assets/button-portfolio-light.svg" alt="irfana.tech"></picture></a>
   <a href="https://www.linkedin.com/in/irfanadwifangga"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-dark.svg"><img src="assets/button-linkedin-light.svg" alt="LinkedIn"></picture></a>
-  <a href="mailto:hello@irfana.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-email-dark.svg"><img src="assets/button-email-light.svg" alt="hello@irfana.tech"></picture></a>
+  <a href="mailto:irvanadwifangga@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-email-dark.svg"><img src="assets/button-email-light.svg" alt="irvanadwifangga@gmail.com"></picture></a>
   <img src="https://komarev.com/ghpvc/?username=irfanadwifangga&label=VIEWS&color=5c554b&style=for-the-badge" alt="Profile views">
 </p>
 
@@ -20,7 +20,7 @@ Functional Consultant at PT Megatama Inti Solusi, working on Microsoft Dynamics 
   <tr>
     <td width="45%" valign="top"><img src="assets/gm-workspace.png" alt="GM Workspace dashboard"></td>
     <td valign="top">
-      <sub>01 &nbsp;·&nbsp; FREELANCE</sub>
+      <sub>01 &nbsp;·&nbsp; FREELANCE &nbsp;·&nbsp; PRIVATE CLIENT PROJECT</sub>
       <h3>GM Workspace</h3>
       Internal platform for a YouTube content team: automated payroll, a tiered bonus engine, and Google Drive integration.
     </td>
@@ -30,7 +30,7 @@ Functional Consultant at PT Megatama Inti Solusi, working on Microsoft Dynamics 
     <td valign="top">
       <sub>02 &nbsp;·&nbsp; FREELANCE</sub>
       <h3>Seria</h3>
-      Web, admin CMS, and payment-integrated webstore for a Minecraft community, plus a Java plugin that talks to the game server over RCON.
+      Web, admin CMS, and payment-integrated webstore for a Minecraft community, plus a Java plugin that talks to the game server over RCON. Source code is private. <a href="https://www.seria.id">Website</a> &nbsp;·&nbsp; <a href="https://www.store.seria.id">Store</a>
     </td>
   </tr>
   <tr>
@@ -47,7 +47,7 @@ Functional Consultant at PT Megatama Inti Solusi, working on Microsoft Dynamics 
 
 ## Stack
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img width="100%" src="assets/stack-light.svg" alt="At work: Business Central, Power Automate, Python. Freelance: TypeScript, Next.js, React, Tailwind CSS. Data: PostgreSQL, Prisma, Supabase. Also: Java, Go, C#. Tools: Git, GitHub Actions (CI/CD), Vercel"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img width="100%" src="assets/stack-light.svg" alt="At work: Business Central, Power Automate. Languages: TypeScript / JavaScript, Python, Go, Java, C#. Frontend: Next.js, React, Astro, Vite, Tailwind CSS. Backend: Node.js, Express. Data: PostgreSQL, Prisma, Supabase, SQLite. Tools: Git, GitHub Actions, Docker, Vercel, AWS, Google Cloud, Postman"></picture>
 
 ## Experience
 
@@ -55,4 +55,4 @@ Functional Consultant at PT Megatama Inti Solusi, working on Microsoft Dynamics 
 **Freelance Fullstack Developer** &nbsp;·&nbsp; GM Workspace, July 2026 to present<br>
 **Freelance Fullstack Developer** &nbsp;·&nbsp; Seria, January 2026 to present<br>
 **Backend Developer Intern** &nbsp;·&nbsp; PT. Rizq Sanjaya Teknologi, on a multi-branch point of sale system, February to June 2026<br>
-**Best Presentation** &nbsp;·&nbsp; Expo 2025, Politeknik Negeri Lampung
+**D3 Manajemen Informatika** &nbsp;·&nbsp; Politeknik Negeri Lampung, graduated September 2026, GPA 3.76. Best Presentation at Expo 2025
