@@ -4,9 +4,10 @@
 </picture>
 
 <p align="center">
-  <a href="https://irfana.tech">irfana.tech</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/irfanadwifangga">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:hello@irfana.tech">hello@irfana.tech</a>
+  <a href="https://irfana.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-portfolio-dark.svg"><img src="assets/button-portfolio-light.svg" alt="irfana.tech"></picture></a>
+  <a href="https://www.linkedin.com/in/irfanadwifangga"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-dark.svg"><img src="assets/button-linkedin-light.svg" alt="LinkedIn"></picture></a>
+  <a href="mailto:hello@irfana.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-email-dark.svg"><img src="assets/button-email-light.svg" alt="hello@irfana.tech"></picture></a>
+  <img src="https://komarev.com/ghpvc/?username=irfanadwifangga&label=VIEWS&color=5c554b&style=for-the-badge" alt="Profile views">
 </p>
 
 Functional Consultant at PT Megatama Inti Solusi, working on Microsoft Dynamics 365 Business Central in the AI division. Outside of that, I build web applications and APIs, mostly the parts where correctness matters: payments, payroll, and integrations. Open to freelance work.
@@ -46,16 +47,12 @@ Functional Consultant at PT Megatama Inti Solusi, working on Microsoft Dynamics 
 
 ## Stack
 
-| | |
-| --- | --- |
-| **At work** | Business Central, Power Automate, Python |
-| **Freelance** | TypeScript, Next.js, React, Tailwind CSS |
-| **Data** | PostgreSQL, Prisma, Supabase |
-| **Also** | Java, Go, Django |
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img width="100%" src="assets/stack-light.svg" alt="At work: Business Central, Power Automate, Python. Freelance: TypeScript, Next.js, React, Tailwind CSS. Data: PostgreSQL, Prisma, Supabase. Also: Java, Go, C#. Tools: Git, GitHub Actions (CI/CD), Vercel"></picture>
 
 ## Experience
 
 **Functional Consultant** &nbsp;·&nbsp; PT Megatama Inti Solusi, November 2026 to present<br>
-**Freelance Fullstack Developer** &nbsp;·&nbsp; Seria, GM Workspace<br>
-**Backend Developer Intern** &nbsp;·&nbsp; PT. Rizq Sanjaya Teknologi, on a multi-branch point of sale system<br>
+**Freelance Fullstack Developer** &nbsp;·&nbsp; GM Workspace, July 2026 to present<br>
+**Freelance Fullstack Developer** &nbsp;·&nbsp; Seria, January 2026 to present<br>
+**Backend Developer Intern** &nbsp;·&nbsp; PT. Rizq Sanjaya Teknologi, on a multi-branch point of sale system, February to June 2026<br>
 **Best Presentation** &nbsp;·&nbsp; Expo 2025, Politeknik Negeri Lampung
